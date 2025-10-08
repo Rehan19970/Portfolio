@@ -3,19 +3,19 @@ import { motion } from "framer-motion";
 
 const testimonials = [
   {
-    text: "I thought it was impossible to make a website as beautiful as our product, but Haris proved me wrong.",
+    text: "I thought it was impossible to make a website as beautiful as our product, but Rehans proved me wrong.",
     name: "Sara Lee",
     role: "CFO of Acme Co",
     avatar: "https://randomuser.me/api/portraits/women/4.jpg",
   },
   {
-    text: "I've never met a web developer who truly cares about their clients' success like Haris does.",
+    text: "I've never met a web developer who truly cares about their clients' success like Rehan does.",
     name: "Chris Brown",
     role: "COO of DEF Corp",
     avatar: "https://randomuser.me/api/portraits/men/5.jpg",
   },
   {
-    text: "After Haris optimized our website, our traffic increased by 50%. We can't thank them enough!",
+    text: "After Rehan optimized our website, our traffic increased by 50%. We can't thank them enough!",
     name: "Lisa Wang",
     role: "CTO of 456 Enterprises",
     avatar: "https://randomuser.me/api/portraits/women/6.jpg",
