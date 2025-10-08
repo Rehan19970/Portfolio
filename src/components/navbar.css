@@ -1,0 +1,134 @@
+/* Base Navbar Styles */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: #1b1b1b;
+  z-index: 1000;
+  box-shadow: 0 2px 6px rgba(14, 10, 10, 0.3);
+}
+
+.navbar-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: white;
+  font-weight: bold;
+  font-size: 1.2rem;
+  text-decoration: none;
+}
+
+.navbar-links {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+.nav-link {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s;
+  cursor: pointer;
+}
+
+.nav-link:hover {
+  color: #38bdf8;
+}
+
+.active-link {
+  color: #38bdf8;
+  font-weight: bold;
+}
+
+.menu-toggle {
+  display: none;
+}
+
+/* ===========================
+   📱 Mobile Screens (200px → 768px)
+=========================== */
+@media (max-width: 768px) {
+  .navbar-container {
+    padding: 10px 20px;
+  }
+
+  .navbar-links {
+    position: absolute;
+    top: 70px;
+    right: 0;
+    width: 100%;
+    height: calc(100vh - 70px);
+    background: #150f0f;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    display: none; /* menu toggle button سے show ہوگا */
+  }
+
+  .navbar-links.active {
+    display: flex;
+  }
+
+  .menu-toggle {
+    display: block;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1.5rem;
+    cursor: pointer;
+  }
+}
+
+/* ===========================
+   💻 Tablet Screens (769px → 1200px)
+=========================== */
+@media (min-width: 769px) and (max-width: 1200px) {
+  .navbar-links {
+    gap: 20px;
+  }
+
+  .nav-link {
+    font-size: 1rem;
+  }
+}
+
+/* ===========================
+   🖥️ Desktop Screens (1201px → 3000px)
+=========================== */
+@media (min-width: 1201px) {
+  .navbar-container {
+    padding: 20px 80px;
+  }
+
+  .nav-link {
+    font-size: 1.1rem;
+  }
+}
+
+/* ===========================
+   🖥️ Ultra Wide Screens (3001px → 5000px)
+=========================== */
+@media (min-width: 3001px) {
+  .navbar-container {
+    max-width: 3000px;
+  }
+
+  .nav-link {
+    font-size: 1.5rem;
+  }
+
+  .navbar-logo {
+    font-size: 2rem;
+  }
+}
